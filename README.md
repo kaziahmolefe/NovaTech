@@ -30,7 +30,7 @@ studies, tutoring and career planning into one platform.
 
 ```
 NovaTech/
-├── [folders and key files, from tree /F]
+├── edutracK
 └── README.md
 ```
 
