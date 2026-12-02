@@ -1,9 +1,8 @@
-# NovaTech Digital
-
-## Project Overview
+# NovaTech Digital | A Project by Kaziah Molefe
 
 # Edutrack Student Portal
-# A Project for NovaTech
+
+# Project Overview
 
 A Student Integrated Management System (SIMS) that brings a student's
 studies, tutoring and career planning into one platform.
