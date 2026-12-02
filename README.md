@@ -3,26 +3,49 @@
 ## Project Overview
 
 # Edutrack Student Portal
+# A Project for NovaTech
 
-## Day 1
+A Student Integrated Management System (SIMS) that brings a student's
+studies, tutoring and career planning into one platform.
 
-Established initial front-end structure based on draw.io sketch of project design. Assessed colours, fonts, spacing and functionality (form handling, client-side valdation, responsive design)
+## Features
 
-### Tech Stack
+- **Dashboard:** activity snapshot, upcoming assessments, school notices and timetable
+- **Resources:** downloadable educational material
+- **Uploads:** submit work
+- **Tutor Match:** offer or request tutoring by module, year level, dates and
+  online/in-person preference; the system matches the best fit
+- **Careers Hub:** institutions guide, learnerships, graduate programmes,
+  internships and counsellor session booking
+- **Profile:** edit personal information and log out
+- **Accessibility and usability:** dark/light mode, password visibility toggle,
+  easy navigation with links and scrolling
 
-HTML5
-CSS3 - separated into an external stylesheet
-JavaScript
-Image assets
+## Tech Stack
 
-### Local development and Testing
+- Frontend: HTML, CSS, JavaScript
+- Backend: IndexedDB database
+- Tools: VS Code, Git, GitHub, CodeforGeeks, Fontawesome
 
-Tested using VS Code Live Server.
-URL: http://127.0.0:5500/Day%201/index.html
-Page loads correctly
-Background displays
-NovaTech logo displays
-Validation message for empty username and/or empty password
-Successful message for username and password entered - field requirements to be implemented at a later stage (username contains @...com, password contains symbols)
-Form submits to JavaScript
-Visible and styled register link
+## Project Structure
+
+```
+NovaTech/
+├── [folders and key files, from tree /F]
+└── README.md
+```
+
+## Getting Started
+
+1. Clone the repository:
+   `git clone [repo URL]`
+2. Open the edutrack folder in VS Code.
+3. Open index.html in a browser / run the start command
+4. Click on the register link and fill in the form appropriately
+5. Allow the application to redirect to login, fill in your details and enjoy exploring!
+
+## Author
+Palesa Nomalanga Kaziah Molefe | NovaTech Digital 
+## Author
+
+[Your name], [course or institution]
