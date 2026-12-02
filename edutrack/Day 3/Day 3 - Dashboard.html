@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Edutrack Student Portal</title>
+<link rel="stylesheet" href="../css/style.css">
+<script>try{var t=localStorage.getItem('edu-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../js/db.js" defer></script>
+<script src="../js/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+<div class="app-layout">
+<aside class="sidebar" id="sidebar">
+<a href="../Day%203/Day%203%20-%20Dashboard.html" class="brand"><img src="../images/novatech-logo.png" alt="NovaTech Digital logo"><span><strong>EDU<span>TRACK</span></strong><small>STUDENT PORTAL</small></span></a>
+<div class="profile"><div class="avatar" id="pAvatar">S</div><div><strong id="pName">Student</strong></div></div>
+<p class="nav-heading">WORKSPACE</p>
+<nav class="navigation"><a class="nav-link active" href="../Day%203/Day%203%20-%20Dashboard.html"><span>▦</span>Dashboard</a><a class="nav-link" href="../Day%203/Day%203%20-%20Resources.html"><span>▤</span>Resources</a><a class="nav-link" href="../Day%204/Day%204%20-%20Uploads.html"><span>⇧</span>Uploads</a><a class="nav-link" href="../Day%204/Day%204%20-%20Downloads.html"><span>⇩</span>Downloads</a><a class="nav-link" href="../Day%205/Day%205%20-%20Tutor%20Match.html"><span>✦</span>Tutor Match</a><a class="nav-link" href="../Day%205/Day%205%20-%20Career%20Hub.html"><span>➚</span>Career Hub</a><a class="nav-link" href="../Day%205/Day%205%20-%20Personal%20Info.html"><span>☺</span>Personal Info</a><a class="nav-link" href="../Day%205/Day%205%20-%20Contact%20Us.html"><span>✉</span>Contact Us</a><a class="nav-link" href="#" id="logout"><span>↪</span>Log out</a></nav>
+<div class="sidebar-footer"><span class="status-dot"></span> Student Portal Online<small>Powered by NovaTech Digital</small></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<main class="main-content">
+<header class="topbar">
+<div class="tools"><button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button><img class="mobile-brand" src="../images/novatech-logo.png" alt="Edutrack logo"><div><p class="eyebrow">STUDENT WORKSPACE</p><h1>Dashboard</h1></div></div>
+<div class="tools"><span class="topbar-date" id="currentDate"></span><button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button></div>
+</header>
+<section class="welcome-banner"><div class="welcome-copy"><span class="pill">YOUR ACADEMIC JOURNEY</span><h2>Welcome back, <span id="wName">Student</span>! ✦</h2><p>Stay organised, find a tutor, explore your career options and keep moving towards your goals.</p><a class="button button-light" href="../Day%203/Day%203%20-%20Resources.html">Explore resources →</a></div>
+<div class="welcome-art" aria-hidden="true"><div class="art-circle">✦</div><div class="art-book">EDU<br><span>TRACK</span></div><div class="art-sparkle">✧</div></div></section>
+<section class="section-block"><div class="section-heading"><div><p class="eyebrow">YOUR OVERVIEW</p><h2>Academic Snapshot</h2></div><span class="muted">Your portal at a glance</span></div><div class="stats-grid"><article class="stat-card"><div class="stat-icon ">▤</div><p>Learning resources</p><h3 id="stRes">0</h3><small>Materials available</small></article><article class="stat-card"><div class="stat-icon purple-icon">◷</div><p>Upcoming assessments</p><h3 id="stAss">0</h3><small>Check your schedule</small></article><article class="stat-card"><div class="stat-icon peach-icon">⇧</div><p>Assessments submitted</p><h3 id="stSub">0</h3><small>Uploaded so far</small></article><article class="stat-card"><div class="stat-icon purple-icon">✦</div><p>Tutor requests</p><h3 id="stReq">0</h3><small>Connections sent</small></article></div></section>
+<div class="dashboard-columns"><section class="content-card"><div class="section-heading"><div><p class="eyebrow">NOTICE BOARD</p><h2>Latest announcements</h2></div><span class="mini-label">UPDATES</span></div>
+<article class="announcement"><div class="announcement-icon">✦</div><div><h3>Review your learning materials</h3><p>Visit Resources for study documents and revision guides.</p><small>Academic notice</small></div></article>
+<article class="announcement"><div class="announcement-icon purple-icon">⚑</div><div><h3>Semester exams approaching</h3><p>Check the assessment schedule and submit work on time.</p><small>Examinations</small></div></article>
+<article class="announcement"><div class="announcement-icon peach-icon">➚</div><div><h3>New: Tutor Match and Career Hub</h3><p>Find peer tutors and book a career counsellor.</p><small>Portal update</small></div></article></section>
+<section class="content-card"><div class="section-heading"><div><p class="eyebrow">PLAN AHEAD</p><h2>Assessment schedule</h2></div></div><div id="assessList"></div></section></div>
+<section class="content-card"><div class="section-heading"><div><p class="eyebrow">THIS WEEK</p><h2>Timetable</h2></div></div><div class="table-wrap"><table><tr><th>Day</th><th>Time</th><th>Module</th></tr><tr><td>Monday</td><td>08:00</td><td>Programming</td></tr><tr><td>Tuesday</td><td>10:00</td><td>Databases</td></tr><tr><td>Wednesday</td><td>09:00</td><td>Web Development</td></tr><tr><td>Thursday</td><td>13:00</td><td>Networking</td></tr><tr><td>Friday</td><td>08:00</td><td>Professional Practice</td></tr></table></div></section>
+<section class="quick-access"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2>Quick access</h2></div>
+<a href="../Day%204/Day%204%20-%20Uploads.html" class="quick-link"><span class="quick-icon">⇧</span><span><strong>Upload work</strong><small>Submit an assessment</small></span></a>
+<a href="../Day%205/Day%205%20-%20Tutor%20Match.html" class="quick-link"><span class="quick-icon purple-icon">✦</span><span><strong>Tutor Match</strong><small>Find or offer help</small></span></a>
+<a href="../Day%205/Day%205%20-%20Career%20Hub.html" class="quick-link"><span class="quick-icon peach-icon">➚</span><span><strong>Career Hub</strong><small>Opportunities</small></span></a></section>
+<footer class="page-footer">© 2026 Edutrack Student Portal · Powered by NovaTech Digital ♡ A KAZIAH EXPERIENCE</footer>
+</main>
+</div>
+</body>
+</html>
