@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutor Match | Edutrack Student Portal</title>
+<link rel="stylesheet" href="../css/style.css">
+<script>try{var t=localStorage.getItem('edu-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../js/db.js" defer></script>
+<script src="../js/app.js" defer></script>
+</head>
+<body data-page="tutors">
+<div class="app-layout">
+<aside class="sidebar" id="sidebar">
+<a href="../Day%203/Day%203%20-%20Dashboard.html" class="brand"><img src="../images/novatech-logo.png" alt="NovaTech Digital logo"><span><strong>EDU<span>TRACK</span></strong><small>STUDENT PORTAL</small></span></a>
+<div class="profile"><div class="avatar" id="pAvatar">S</div><div><strong id="pName">Student</strong></div></div>
+<p class="nav-heading">WORKSPACE</p>
+<nav class="navigation"><a class="nav-link" href="../Day%203/Day%203%20-%20Dashboard.html"><span>▦</span>Dashboard</a><a class="nav-link" href="../Day%203/Day%203%20-%20Resources.html"><span>▤</span>Resources</a><a class="nav-link" href="../Day%204/Day%204%20-%20Uploads.html"><span>⇧</span>Uploads</a><a class="nav-link" href="../Day%204/Day%204%20-%20Downloads.html"><span>⇩</span>Downloads</a><a class="nav-link active" href="../Day%205/Day%205%20-%20Tutor%20Match.html"><span>✦</span>Tutor Match</a><a class="nav-link" href="../Day%205/Day%205%20-%20Career%20Hub.html"><span>➚</span>Career Hub</a><a class="nav-link" href="../Day%205/Day%205%20-%20Personal%20Info.html"><span>☺</span>Personal Info</a><a class="nav-link" href="../Day%205/Day%205%20-%20Contact%20Us.html"><span>✉</span>Contact Us</a><a class="nav-link" href="#" id="logout"><span>↪</span>Log out</a></nav>
+<div class="sidebar-footer"><span class="status-dot"></span> Student Portal Online<small>Powered by NovaTech Digital</small></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<main class="main-content">
+<header class="topbar">
+<div class="tools"><button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button><img class="mobile-brand" src="../images/novatech-logo.png" alt="Edutrack logo"><div><p class="eyebrow">PEER LEARNING</p><h1>Tutor Match</h1></div></div>
+<div class="tools"><span class="topbar-date" id="currentDate"></span><button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button></div>
+</header>
+<div class="content-card"><h2>Post a listing</h2><p class="muted">Offer to tutor a subject or ask for help. We match you by subject, year level, mode and availability. Sample students are included for demonstration.</p>
+<form id="tForm" novalidate><div class="two"><label>I want to<select id="ttype"><option value="offer">Offer to tutor</option><option value="seek">Find a tutor</option></select></label><label>Subject<select id="subject"></select></label></div><div class="two"><label>Year level<select id="level"></select></label><label>Preferred mode<select id="mode"></select></label></div>
+<label>Availability<span class="checks"><label class="check"><input type="checkbox" name="slot" value="Weekdays"> Weekdays</label><label class="check"><input type="checkbox" name="slot" value="Evenings"> Evenings</label><label class="check"><input type="checkbox" name="slot" value="Weekends"> Weekends</label></span></label>
+<label>Note (optional)<textarea id="note" rows="2" placeholder="e.g. Need help with SQL joins"></textarea></label><button class="button" type="submit">Post listing</button></form><div id="out" class="msg"></div></div>
+<div class="section-heading"><div><p class="eyebrow">SMART MATCHING</p><h2>Your matches</h2></div></div><div id="matches"></div>
+<div class="content-card"><h2>Browse listings</h2><div class="filters"><select id="fSubject"></select><select id="fType"><option value="">Tutors and students</option><option value="offer">Tutors only</option><option value="seek">Students needing help</option></select></div><div id="browse"></div></div>
+<div class="content-card"><h2>My connection requests</h2><div id="reqs"></div></div>
+<footer class="page-footer">© 2026 Edutrack Student Portal · Powered by NovaTech Digital ♡ A KAZIAH EXPERIENCE</footer>
+</main>
+</div>
+</body>
+</html>
