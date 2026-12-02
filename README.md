@@ -23,7 +23,7 @@ studies, tutoring and career planning into one platform.
 
 ## Tech Stack
 
-- Frontend: HTML, CSS, JavaScript
+- Frontend: HTML5, CSS3, JavaScript
 - Backend: IndexedDB database
 - Tools: VS Code, Git, GitHub, CodeforGeeks, Fontawesome
 
@@ -38,14 +38,12 @@ NovaTech/
 ## Getting Started
 
 1. Clone the repository:
-   `git clone [repo URL]`
+   `git clone kaziahmolefe/NovaTech`
 2. Open the edutrack folder in VS Code.
 3. Open index.html in a browser / run the start command
 4. Click on the register link and fill in the form appropriately
 5. Allow the application to redirect to login, fill in your details and enjoy exploring!
 
 ## Author
-Palesa Nomalanga Kaziah Molefe | NovaTech Digital 
-## Author
+Palesa Nomalanga Kaziah Molefe | Software Developer | NovaTech Digital 
 
-[Your name], [course or institution]
