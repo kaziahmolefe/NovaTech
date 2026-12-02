@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | Edutrack Student Portal</title>
+<link rel="stylesheet" href="../css/style.css">
+<script>try{var t=localStorage.getItem('edu-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../js/db.js" defer></script>
+<script src="../js/app.js" defer></script>
+</head>
+<body data-page="register">
+<header class="auth-header">
+  <a href="../Day%202/Day%202%20-%20Login.html" class="brand">
+    <img src="../images/novatech-logo.png" alt="NovaTech Digital logo">
+    <span><strong>EDU<span>TRACK</span></strong><small>STUDENT PORTAL</small></span>
+  </a>
+  <nav>
+    <a href="../Day%202/Day%202%20-%20Login.html">Login</a>
+    <a href="../Day%202/Day%202%20-%20Register.html" class="active">Register</a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+  </nav>
+</header>
+<div class="auth-wrap">
+  <div class="auth-art">
+    <span class="pill" style="align-self:flex-start">JOIN EDUTRACK</span>
+    <h2>Start your journey</h2>
+    <p>Create your account to access your student portal.</p>
+  </div>
+  <div class="content-card auth-card">
+    <h1>Student Registration</h1>
+    <form id="regForm" novalidate>
+      <div class="two">
+        <label>First name
+          <input id="firstName" type="text" placeholder="e.g. Amina" autocomplete="given-name" title="Use letters only." required>
+          <span class="hint">Letters only.</span>
+        </label>
+        <label>Last name
+          <input id="lastName" type="text" placeholder="e.g. Patel" autocomplete="family-name" title="Use letters only." required>
+          <span class="hint">Letters only.</span>
+        </label>
+      </div>
+      <label>Student number
+        <input id="studentNo" type="text" placeholder="Up to 7 digits" inputmode="numeric" pattern="[0-9]{1,7}" maxlength="7" title="Enter up to 7 digits only." required>
+        <span class="hint">Numbers only, up to 7 digits.</span>
+      </label>
+      <label>Username
+        <input id="username" type="text" placeholder="4-20 characters, including a number" autocomplete="username" pattern="(?=.*[0-9])[A-Za-z0-9_]{4,20}" title="Use 4-20 letters, numbers or underscores, including at least one number." required>
+        <span class="hint">4-20 characters: letters, numbers, underscore; include at least one number.</span>
+      </label>
+      <label>Email
+        <input id="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+      </label>
+      <div class="two">
+        <label>Campus<select id="campus" required></select></label>
+        <label>Course / programme
+          <input id="course" type="text" placeholder="e.g. Diploma in Information Technology" required>
+        </label>
+      </div>
+      <label>Password
+        <span class="password-field">
+          <input id="password" type="password" placeholder="8+ characters with upper/lowercase, number and symbol" autocomplete="new-password" required>
+          <button class="password-toggle" type="button" aria-label="Show password" aria-controls="password" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle><path class="eye-slash" d="m4 4 16 16"></path></svg>
+          </button>
+        </span>
+        <span class="hint">Min 8 characters: uppercase, lowercase, number and special character.</span>
+      </label>
+      <label>Confirm password
+        <span class="password-field">
+          <input id="confirm" type="password" placeholder="Re-enter your password" autocomplete="new-password" required>
+          <button class="password-toggle" type="button" aria-label="Show password" aria-controls="confirm" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle><path class="eye-slash" d="m4 4 16 16"></path></svg>
+          </button>
+        </span>
+      </label>
+      <div id="out" class="msg" role="alert" aria-atomic="true"></div>
+      <button class="button" type="submit">Create account</button>
+    </form>
+    <p>Already registered? <a href="../Day%202/Day%202%20-%20Login.html">Log in</a></p>
+  </div>
+</div>
+<footer class="page-footer">© 2026 Edutrack Student Portal · Powered by NovaTech Digital ♡ A KAZIAH EXPERIENCE</footer>
+</body>
+</html>
