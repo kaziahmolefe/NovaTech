@@ -31,6 +31,58 @@ studies, tutoring and career planning into one platform.
 ```
 NovaTech/
 ├── edutracK
+Folder PATH listing
+Volume serial number is 5637-D5FB
+C:.
+│   
+└───edutrack
+    │   index.html
+    │   
+    ├───css
+    │       style.css
+    │       
+    ├───Day 1
+    │       Day 1 - Sitemap.html
+    │       Day 1 - Wireframe.html       
+    |
+    ├───Day 2
+    │       Day 2 - Login.html
+    │       Day 2 - Register.html
+    │       
+    ├───Day 3
+    │       Day 3 - Dashboard.html
+    │       Day 3 - Resources.html
+    │       
+    ├───Day 4
+    │       Day 4 - Downloads.html
+    │       Day 4 - Uploads.html
+    │       
+    ├───Day 5
+    │       Day 5 - Career Hub.html
+    │       Day 5 - Contact Us.html
+    │       Day 5 - Personal Info.html
+    │       Day 5 - Tutor Match.html
+    │       
+    ├───Day 6
+    ├───Day 7
+    ├───Day 8
+    ├───Day 9
+    ├───Day 10
+    ├───images
+    │       login-background.jpg
+    │       novatech-logo.png
+    │       
+    ├───js
+    │       app.js
+    │       db.js
+    │       
+    └───WIL Documents and Logbook
+            OCC SD WIL - Requirements.pdf
+            OCC SD WIL.pdf
+            OCC SD- WORKPLACE LEARNING LOG BOOK WM-02.docx
+            OCC SD- WORKPLACE LEARNING LOG BOOK WM-02.pdf
+            Submission Checklist.pdf
+            
 └── README.md
 ```
 
